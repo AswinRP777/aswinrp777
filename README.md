@@ -1,69 +1,55 @@
-## Hi there 👋 I'm ASWIN R P
+<div align="center">
 
-🎓 Computer Science Student  
-💻 Full Stack Developer | AI & IoT Enthusiast  
-🚀 Passionate about building impactful tech solutions  
+# Aswin R P
 
----
+**Cybersecurity & Application Security | Full-Stack Development**
 
-## 🚀 About Me
+Building software with a security-first mindset and exploring how applications can be tested, defended, and improved.
 
-- 🔭 Currently building **ColAid** – Smart Assistive Wearable for Color Vision Deficiency  
-- 🧠 Exploring AI + IoT integrations for real-world problems  
-- 🌱 Learning Advanced MERN Stack & System Design  
-- 💬 Ask me about Python, Java, MERN, AI, IoT, and Embedded Systems  
-- ⚡ I enjoy building products that solve meaningful problems  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aswinrp07)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AswinRP777?tab=repositories)
 
----
+</div>
 
-## 🛠 Tech Stack
+## About me
 
-**Languages:**  
-`Python` `Java` `JavaScript` `C` `SQL`
+My background spans full-stack development, AI-assisted applications and embedded systems. My current focus is cybersecurity, particularly web application security, vulnerability assessment, penetration testing in authorized environments, and security monitoring.
 
-**Frontend:**  
-`HTML` `CSS` `Tailwind` `React.js` `Flutter`
+## Security focus
 
-**Backend:**  
-`Node.js` `Express.js` `Flask`
+| Area | Topics and tools I am exploring |
+| :--- | :--- |
+| Application security | OWASP Top 10, API security, access control, authentication |
+| Security testing | Kali Linux, Burp Suite, Nmap, Wireshark |
+| Defensive security | Wazuh, SIEM fundamentals, log analysis, threat hunting |
+| Secure development | Role-based access control, secrets management, secure API design |
 
-**Database:**  
-`MongoDB` `MySQL`
+## Selected projects
 
-**Hardware & IoT:**  
-`ESP32` `Sensors` `Bluetooth Communication`
+| Project | Overview | Technologies |
+| :--- | :--- | :--- |
+| [ColAid](https://github.com/AswinRP777/COLAID) | Wearable-assisted color identification and correction for people with color vision deficiency. | Flutter, Python, Flask, ESP32, BLE |
+| [TaskDoer](https://github.com/AswinRP777/TaskDoer) | Role-based project and task management application for administrators and team members. | React, Node.js, Express, MongoDB |
+| [ROSETTACODE](https://github.com/AswinRP777/ROSETTACODE) | AI-assisted code conversion project exploring translation between programming languages. | JavaScript, HTML, Tailwind CSS, Gemini API |
 
-**Tools:**  
-`Git` `GitHub` `VS Code` `Postman` `Render`
+## Technologies
 
----
+**Languages:** Python · JavaScript · Java · C · SQL
 
-## 📌 Featured Projects
+**Application development:** React · Node.js · Express · Flask · Flutter
 
-👓 **ColAid**  
-Smart wearable assistive device for people with Color Vision Deficiency.  
-Uses ESP32, color detection sensors, LED cues, and mobile app integration.
+**Data and infrastructure:** MongoDB · MySQL · Linux · Git · GitHub
 
-📋 **TaskDoer**  
-MERN stack project task management system with role-based access (Admin & Team Members), task tracking, and workflow management.
+**Embedded systems:** ESP32 · Bluetooth Low Energy
 
-🔄 **ROSETTACODE**  
-AI-powered Python ↔ Java code conversion platform with syntax validation and database storage.
+## Current learning goals
 
-📊 **Expense Tracker**  
-Family expense tracking system with reminders and calendar integration.
+- Document reproducible web and API security assessments in authorized labs.
+- Develop practical security automation and strengthen secure coding skills.
+- Investigate security events and build detection workflows using Wazuh.
 
----
+## Connect
 
-## 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/aswinrp07) · [GitHub repositories](https://github.com/AswinRP777?tab=repositories)
 
-- LinkedIn: https://www.linkedin.com/in/aswinrp07
-- Email: aswinrp16@gmail.com
-
----
-
-⭐ *“Build technology that makes a difference.”*
-
----
-
-![snake gif](https://github.com/aswinrp777/aswinrp777/blob/output/github-snake-dark.svg)
+<sub>Security research and testing should be conducted only on systems you own or have explicit permission to assess.</sub>
