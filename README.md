@@ -1,55 +1,117 @@
+<!-- Animated header | capsule-render -->
 <div align="center">
+  <img width="100%" alt="Aswin R P — Cybersecurity and Full-Stack Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:123C46,100:008F78&height=220&section=header&text=ASWIN%20R%20P&fontSize=55&fontColor=FFFFFF&fontAlignY=37&desc=CYBERSECURITY%20%2F%20FULL-STACK%20DEVELOPMENT&descSize=16&descAlignY=57&animation=fadeIn" />
 
-# Aswin R P
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=55&amp;lines=Cybersecurity+%26+Application+Security;VAPT+%7C+Web+%26+API+Security;SOC+%7C+SIEM+%7C+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
+    <img alt="Cybersecurity, VAPT, SOC, SIEM and Full-Stack Development" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=087F70&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=55&amp;lines=Cybersecurity+%26+Application+Security;VAPT+%7C+Web+%26+API+Security;SOC+%7C+SIEM+%7C+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
+  </picture>
 
-**Cybersecurity & Application Security | Full-Stack Development**
+  <p><b>Understanding how systems work, how they fail, and how to secure them.</b></p>
 
-Building software with a security-first mindset and exploring how applications can be tested, defended, and improved.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aswinrp07)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AswinRP777?tab=repositories)
-
+  <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:aswinrp16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://github.com/aswinrp777?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </div>
 
-## About me
+---
 
-My background spans full-stack development, AI-assisted applications and embedded systems. My current focus is cybersecurity, particularly web application security, vulnerability assessment, penetration testing in authorized environments, and security monitoring.
+## 👨‍💻 About Me
 
-## Security focus
+I'm a cybersecurity-focused developer with a computer science background and experience building full-stack, AI-assisted and IoT applications. I am developing practical skills in application security, vulnerability assessment and defensive security through authorized testing and hands-on labs.
 
-| Area | Topics and tools I am exploring |
+```yaml
+profile:
+  name: Aswin R P
+  focus: Cybersecurity & Application Security
+  background: Full-Stack Development, AI & IoT
+  learning: Web & API Security, VAPT, SOC & SIEM
+  mindset: Build securely, test responsibly, improve continuously
+```
+
+## 🛡️ Security Focus
+
+| Domain | Areas of learning and practice |
 | :--- | :--- |
-| Application security | OWASP Top 10, API security, access control, authentication |
-| Security testing | Kali Linux, Burp Suite, Nmap, Wireshark |
-| Defensive security | Wazuh, SIEM fundamentals, log analysis, threat hunting |
-| Secure development | Role-based access control, secrets management, secure API design |
+| **Application Security** | OWASP Top 10, API security, authentication, access control |
+| **Offensive Security** | VAPT, reconnaissance, authorized web application testing |
+| **Defensive Security** | SOC fundamentals, Wazuh SIEM, threat hunting, log analysis |
+| **Network Security** | Network scanning, traffic analysis |
+| **Secure Development** | RBAC, secrets management, secure API design |
 
-## Selected projects
+**Security tools I'm exploring**
 
-| Project | Overview | Technologies |
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633)
+![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7)
+![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [ColAid](https://github.com/AswinRP777/COLAID) | Wearable-assisted color identification and correction for people with color vision deficiency. | Flutter, Python, Flask, ESP32, BLE |
-| [TaskDoer](https://github.com/AswinRP777/TaskDoer) | Role-based project and task management application for administrators and team members. | React, Node.js, Express, MongoDB |
-| [ROSETTACODE](https://github.com/AswinRP777/ROSETTACODE) | AI-assisted code conversion project exploring translation between programming languages. | JavaScript, HTML, Tailwind CSS, Gemini API |
+| 👓 [**ColAid**](https://github.com/aswinrp777/COLAID) | Wearable and mobile assistive system for people with color vision deficiency. | Flutter, Flask, ESP32 |
+| 📋 [**TaskDoer**](https://github.com/aswinrp777/TaskDoer) | Role-based project and task management, with workflows for admins and team members. | MERN, RBAC |
+| 🔄 [**ROSETTACODE**](https://github.com/aswinrp777/ROSETTACODE-main) | AI-assisted Python ↔ Java code conversion using the Gemini API. | JavaScript, Gemini API, Tailwind CSS |
+| 📊 [**Expense Tracker**](https://github.com/aswinrp777/expensetracker) | Family expense management with reminders and calendar integration. | Expense management |
 
-## Technologies
+## 🛠️ Technical Stack
 
-**Languages:** Python · JavaScript · Java · C · SQL
+**Languages**
 
-**Application development:** React · Node.js · Express · Flask · Flutter
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=F89820)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square)
 
-**Data and infrastructure:** MongoDB · MySQL · Linux · Git · GitHub
+**Web & Mobile Development**
 
-**Embedded systems:** ESP32 · Bluetooth Low Energy
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=639)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=54C5F8)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=white)
 
-## Current learning goals
+**Databases, AI & IoT**
 
-- Document reproducible web and API security assessments in authorized labs.
-- Develop practical security automation and strengthen secure coding skills.
-- Investigate security events and build detection workflows using Wazuh.
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=70B7DB)
+![Gemini API](https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&logo=googlegemini&logoColor=8E9DF8)
+![ESP32](https://img.shields.io/badge/ESP32-0D1117?style=flat-square&logo=espressif&logoColor=E7352C)
+![Bluetooth](https://img.shields.io/badge/Bluetooth-0D1117?style=flat-square&logo=bluetooth&logoColor=3F8CFF)
+![Sensors](https://img.shields.io/badge/Sensors-0D1117?style=flat-square)
 
-## Connect
+**Tools & Platforms**
 
-[LinkedIn](https://www.linkedin.com/in/aswinrp07) · [GitHub repositories](https://github.com/AswinRP777?tab=repositories)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FF6C37)
+![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=white)
 
-<sub>Security research and testing should be conducted only on systems you own or have explicit permission to assess.</sub>
+## 🎯 Current Goals
+
+- [ ] Publish sanitized VAPT case studies from authorized assessments and labs.
+- [ ] Document web and API security testing methodologies.
+- [ ] Build a SOC home-lab portfolio with Wazuh investigations and detection workflows.
+- [ ] Develop Python-based security automation and strengthen secure coding practices.
+
+## 🐍 Contribution Activity
+
+<div align="center">
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://github.com/aswinrp777/aswinrp777/blob/output/github-snake-dark.svg?raw=true" />
+</div>
+
+---
+
+<div align="center">
+  <b>BUILD · ANALYZE · SECURE</b>
+  <p>Always learning. Always building. Always improving.</p>
+  <img width="100%" alt="Teal gradient footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:123C46,100:008F78&height=100&section=footer" />
+</div>
