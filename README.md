@@ -12,9 +12,17 @@
   <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="mailto:aswinrp16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://github.com/aswinrp777?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <p>
+    <a href="#about">About</a> ·
+    <a href="#security">Security</a> ·
+    <a href="#projects">Projects</a> ·
+    <a href="#dashboard">Activity dashboard</a>
+  </p>
 </div>
 
 ---
+
+<a name="about"></a>
 
 ## 👨‍💻 About Me
 
@@ -28,6 +36,8 @@ profile:
   learning: Web & API Security, VAPT, SOC & SIEM
   mindset: Build securely, test responsibly, improve continuously
 ```
+
+<a name="security"></a>
 
 ## 🛡️ Security Focus
 
@@ -46,6 +56,8 @@ profile:
 ![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7)
 ![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&logoColor=white)
+
+<a name="projects"></a>
 
 ## 🚀 Featured Projects
 
@@ -69,7 +81,7 @@ profile:
 **Web & Mobile Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=639)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=663399)
 ![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 ![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=54C5F8)
@@ -95,12 +107,32 @@ profile:
 ![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FF6C37)
 ![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=white)
 
-## 🎯 Current Goals
+<a name="dashboard"></a>
 
-- [ ] Publish sanitized VAPT case studies from authorized assessments and labs.
-- [ ] Document web and API security testing methodologies.
-- [ ] Build a SOC home-lab portfolio with Wazuh investigations and detection workflows.
-- [ ] Develop Python-based security automation and strengthen secure coding practices.
+## 📊 GitHub Command Center
+
+<div align="center">
+  <a href="https://github.com/aswinrp777?tab=overview">
+    <img width="100%" alt="GitHub activity over the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=aswinrp777&amp;bg_color=0D1117&amp;color=E6EDF3&amp;line=2DD4BF&amp;point=FFFFFF&amp;area=true&amp;area_color=123C46&amp;hide_border=true&amp;custom_title=Contribution%20Activity%20%7C%20Last%2031%20Days" />
+  </a>
+  <a href="https://github.com/aswinrp777?tab=overview">
+    <img width="92%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=aswinrp777&amp;theme=dark&amp;background=0D1117&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakLabel=2DD4BF&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=9DA7B3&amp;hide_border=true" />
+  </a>
+  <a href="https://github.com/aswinrp777?tab=repositories">
+    <img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aswinrp777&amp;theme=github_dark" />
+    <img width="48%" alt="Programming languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aswinrp777&amp;theme=github_dark" />
+  </a>
+</div>
+
+<details>
+  <summary><b>Expand detailed contribution analytics</b></summary>
+  <br />
+  <div align="center">
+    <img width="100%" alt="GitHub profile contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aswinrp777&amp;theme=github_dark" />
+  </div>
+</details>
+
+<sub>Charts reflect available GitHub activity and may be cached. Language distribution describes repositories, not skill proficiency.</sub>
 
 ## 🐍 Contribution Activity
 
