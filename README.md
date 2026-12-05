@@ -10,8 +10,9 @@
   <a href="mailto:aswinrp16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-173B2B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://github.com/aswinrp777?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
   <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TRYHACKME-173B2B?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
+  <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box" src="https://img.shields.io/badge/HACK_THE_BOX-173B2B?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
   <p><img alt="Profile views" src="https://komarev.com/ghpvc/?username=aswinrp777&amp;label=PROFILE%20VIEWS&amp;color=008f39&amp;style=flat-square" /></p>
-  <p><sub><a href="#01---profile">PROFILE</a> &nbsp; / &nbsp; <a href="#02---security">SECURITY</a> &nbsp; / &nbsp; <a href="#03---selected-work">PROJECTS</a> &nbsp; / &nbsp; <a href="#04---technical-stack">STACK</a> &nbsp; / &nbsp; <a href="#05---tryhackme">TRYHACKME</a> &nbsp; / &nbsp; <a href="#06---activity-dashboard">ACTIVITY</a></sub></p>
+  <p><sub><a href="#01---profile">PROFILE</a> &nbsp; / &nbsp; <a href="#02---security">SECURITY</a> &nbsp; / &nbsp; <a href="#03---selected-work">PROJECTS</a> &nbsp; / &nbsp; <a href="#04---technical-stack">STACK</a> &nbsp; / &nbsp; <a href="#05---security-labs">LABS</a> &nbsp; / &nbsp; <a href="#06---activity-dashboard">ACTIVITY</a></sub></p>
 </div>
 
 ## 01 - Profile
@@ -29,7 +30,7 @@ aswin@portfolio:~$ whoami
   EXPLORE     Web/API security, VAPT, SOC & SIEM
   SECURITY    Metasploit Framework (msfconsole)
   SIEM        Splunk & Wazuh
-  LABS        Metasploitable & TryHackMe
+  LABS        Metasploitable, TryHackMe & Hack The Box
   INTERESTS   Active Directory, network security & automation
   AI TOOLS    ChatGPT, Gemini, Claude, DeepSeek
   DEV TOOLS   OpenAI Codex, Google Antigravity, VS Code
@@ -84,6 +85,7 @@ aswin@portfolio:~$ whoami
   <sub>SECURITY LABS · PRACTICAL TRAINING</sub><br/><br/>
   <a href="https://docs.rapid7.com/metasploit/metasploitable-2/"><img alt="Metasploitable" src="https://img.shields.io/badge/Metasploitable-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=39FF88" /></a>
   <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-0D1117?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
+  <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box" src="https://img.shields.io/badge/Hack_The_Box-0D1117?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
   <br/>
   <sub>Familiar with Metasploit Framework (msfconsole) and intentionally vulnerable virtual machines for authorized security testing.</sub>
 </div>
@@ -167,16 +169,30 @@ aswin@portfolio:~$ whoami
   <sub>Familiar with AI-assisted software development and agentic coding workflows.</sub>
 </div>
 
-## 05 - TryHackMe
+## 05 - Security Labs
 
 <div align="center">
   <sub>HANDS-ON CYBERSECURITY / PRACTICAL LEARNING</sub><br/><br/>
-  <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe profile: aswinrp79" src="https://img.shields.io/badge/TryHackMe-aswinrp79-008F39?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=0D1117" /></a>
-  <p>Cybersecurity labs, security challenges and practical learning in authorized environments.</p>
-  <a href="https://tryhackme.com/p/aswinrp79"><img alt="View TryHackMe profile and achievements" src="https://img.shields.io/badge/VIEW_PROFILE_%26_ACHIEVEMENTS-173B2B?style=flat-square&amp;logoColor=white" /></a>
 </div>
 
-<!-- Optional: To display your official TryHackMe statistics card, copy the image URL from your TryHackMe profile badge sharing options and insert it here inside an img tag linked to https://tryhackme.com/p/aswinrp79. GitHub README files do not support iframe embeds. -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe profile: aswinrp79" src="https://img.shields.io/badge/TryHackMe-aswinrp79-008F39?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=0D1117" /></a>
+      <h3>TryHackMe</h3>
+      <p>Cybersecurity labs, guided learning and practical challenges.</p>
+      <a href="https://tryhackme.com/p/aswinrp79"><img alt="View TryHackMe profile" src="https://img.shields.io/badge/VIEW_PROFILE-173B2B?style=flat-square&amp;logo=tryhackme&amp;logoColor=white" /></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box profile" src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00&amp;labelColor=0D1117" /></a>
+      <h3>Hack The Box</h3>
+      <p>Hands-on security training and authorized hacking challenges.</p>
+      <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="View Hack The Box profile" src="https://img.shields.io/badge/VIEW_PROFILE-173B2B?style=flat-square&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
+    </td>
+  </tr>
+</table>
+
+<!-- Official platform statistics cards can be added when verified public badge image URLs are available. -->
 
 ## 06 - Activity Dashboard
 
