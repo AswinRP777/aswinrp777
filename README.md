@@ -27,6 +27,8 @@ aswin@portfolio:~$ whoami
   MOBILE      Flutter & Dart | ColAid (B.Tech main project)
   BACKGROUND  Full-stack, AI & IoT applications
   EXPLORE     Web/API security, VAPT, SOC & SIEM
+  SECURITY    Metasploit Framework (msfconsole)
+  LABS        Metasploitable & TryHackMe
   INTERESTS   Active Directory, network security & automation
   AI TOOLS    ChatGPT, Gemini, Claude, DeepSeek
   DEV TOOLS   OpenAI Codex, Google Antigravity, VS Code
@@ -71,8 +73,15 @@ aswin@portfolio:~$ whoami
   <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=39FF88" />
   <img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=FF6633" />
   <img alt="Nmap" src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&amp;logoColor=white" />
+  <a href="https://www.metasploit.com/"><img alt="Metasploit Framework (msfconsole)" src="https://img.shields.io/badge/Metasploit_(msfconsole)-0D1117?style=for-the-badge&amp;logo=metasploit&amp;logoColor=2596CD" /></a>
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&amp;logo=wireshark&amp;logoColor=1679A7" />
   <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&amp;logoColor=white" />
+  <br/><br/>
+  <sub>SECURITY LABS · PRACTICAL TRAINING</sub><br/><br/>
+  <a href="https://docs.rapid7.com/metasploit/metasploitable-2/"><img alt="Metasploitable" src="https://img.shields.io/badge/Metasploitable-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=39FF88" /></a>
+  <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-0D1117?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
+  <br/>
+  <sub>Familiar with Metasploit Framework (msfconsole) and intentionally vulnerable virtual machines for authorized security testing.</sub>
 </div>
 
 ## 03 - Selected Work
