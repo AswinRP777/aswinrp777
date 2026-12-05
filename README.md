@@ -1,149 +1,163 @@
-<!-- Animated header | capsule-render -->
+<!-- ASWIN R P | GitHub profile -->
 <div align="center">
-  <img width="100%" alt="Aswin R P — Cybersecurity and Full-Stack Development" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:123C46,100:008F78&height=220&section=header&text=ASWIN%20R%20P&fontSize=55&fontColor=FFFFFF&fontAlignY=37&desc=CYBERSECURITY%20%2F%20FULL-STACK%20DEVELOPMENT&descSize=16&descAlignY=57&animation=fadeIn" />
-
+  <img width="100%" alt="Aswin R P — Cybersecurity and software development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:103A28,100:008F39&amp;height=230&amp;section=header&amp;text=ASWIN%20R%20P&amp;fontSize=44&amp;fontColor=ECFDF5&amp;fontAlignY=37&amp;desc=CYBERSECURITY%20%7C%20FULL-STACK%20DEVELOPMENT&amp;descSize=15&amp;descAlignY=57&amp;animation=fadeIn" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=2DD4BF&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=55&amp;lines=Cybersecurity+%26+Application+Security;VAPT+%7C+Web+%26+API+Security;SOC+%7C+SIEM+%7C+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
-    <img alt="Cybersecurity, VAPT, SOC, SIEM and Full-Stack Development" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=087F70&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=55&amp;lines=Cybersecurity+%26+Application+Security;VAPT+%7C+Web+%26+API+Security;SOC+%7C+SIEM+%7C+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
+    <img alt="Web and API security, VAPT, SOC, SIEM and full-stack development" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=087B42&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
   </picture>
-
-  <p><b>Understanding how systems work, how they fail, and how to secure them.</b></p>
-
-  <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="mailto:aswinrp16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="https://github.com/aswinrp777?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
-  <p>
-    <a href="#about">About</a> ·
-    <a href="#security">Security</a> ·
-    <a href="#projects">Projects</a> ·
-    <a href="#dashboard">Activity dashboard</a>
-  </p>
+  <p><b>Build securely. Test responsibly. Defend intelligently.</b></p>
+  <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-008F39?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="mailto:aswinrp16@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-173B2B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://github.com/aswinrp777?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TRYHACKME-173B2B?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
+  <p><img alt="Profile views" src="https://komarev.com/ghpvc/?username=aswinrp777&amp;label=PROFILE%20VIEWS&amp;color=008f39&amp;style=flat-square" /></p>
+  <p><sub><a href="#01---profile">PROFILE</a> &nbsp; / &nbsp; <a href="#02---security">SECURITY</a> &nbsp; / &nbsp; <a href="#03---selected-work">PROJECTS</a> &nbsp; / &nbsp; <a href="#04---technical-stack">STACK</a> &nbsp; / &nbsp; <a href="#05---tryhackme">TRYHACKME</a> &nbsp; / &nbsp; <a href="#06---activity-dashboard">ACTIVITY</a></sub></p>
 </div>
 
----
+## 01 - Profile
 
-<a name="about"></a>
+I'm a cybersecurity enthusiast and full-stack developer with a computer science background. I explore application security through authorized VAPT practice and defensive security through SOC labs, while building software across web development, AI and IoT.
 
-## 👨‍💻 About Me
+```text
+aswin@portfolio:~$ whoami
 
-I'm a cybersecurity-focused developer with a computer science background and experience building full-stack, AI-assisted and IoT applications. I am developing practical skills in application security, vulnerability assessment and defensive security through authorized testing and hands-on labs.
-
-```yaml
-profile:
-  name: Aswin R P
-  focus: Cybersecurity & Application Security
-  background: Full-Stack Development, AI & IoT
-  learning: Web & API Security, VAPT, SOC & SIEM
-  mindset: Build securely, test responsibly, improve continuously
+  FOCUS       Cybersecurity & Application Security
+  BUILD       Full-stack, AI & IoT applications
+  EXPLORE     Web/API security, VAPT, SOC & SIEM
+  INTERESTS   Active Directory, network security & automation
+  APPROACH    Build securely. Test responsibly.
 ```
 
-<a name="security"></a>
+## 02 - Security
 
-## 🛡️ Security Focus
-
-| Domain | Areas of learning and practice |
-| :--- | :--- |
-| **Application Security** | OWASP Top 10, API security, authentication, access control |
-| **Offensive Security** | VAPT, reconnaissance, authorized web application testing |
-| **Defensive Security** | SOC fundamentals, Wazuh SIEM, threat hunting, log analysis |
-| **Network Security** | Network scanning, traffic analysis |
-| **Secure Development** | RBAC, secrets management, secure API design |
-
-**Security tools I'm exploring**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=2DD4BF)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633)
-![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7)
-![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&logoColor=white)
-
-<a name="projects"></a>
-
-## 🚀 Featured Projects
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| 👓 [**ColAid**](https://github.com/aswinrp777/COLAID) | Wearable and mobile assistive system for people with color vision deficiency. | Flutter, Flask, ESP32 |
-| 📋 [**TaskDoer**](https://github.com/aswinrp777/TaskDoer) | Role-based project and task management, with workflows for admins and team members. | MERN, RBAC |
-| 🔄 [**ROSETTACODE**](https://github.com/aswinrp777/ROSETTACODE-main) | AI-assisted Python ↔ Java code conversion using the Gemini API. | JavaScript, Gemini API, Tailwind CSS |
-| 📊 [**Expense Tracker**](https://github.com/aswinrp777/expensetracker) | Family expense management with reminders and calendar integration. | Expense management |
-
-## 🛠️ Technical Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=F89820)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square)
-
-**Web & Mobile Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css&logoColor=663399)
-![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=54C5F8)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=white)
-
-**Databases, AI & IoT**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=70B7DB)
-![Gemini API](https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&logo=googlegemini&logoColor=8E9DF8)
-![ESP32](https://img.shields.io/badge/ESP32-0D1117?style=flat-square&logo=espressif&logoColor=E7352C)
-![Bluetooth](https://img.shields.io/badge/Bluetooth-0D1117?style=flat-square&logo=bluetooth&logoColor=3F8CFF)
-![Sensors](https://img.shields.io/badge/Sensors-0D1117?style=flat-square)
-
-**Tools & Platforms**
-
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FF6C37)
-![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=white)
-
-<a name="dashboard"></a>
-
-## 📊 GitHub Command Center
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>01 / Application &amp; API Security</b><br/><br/>
+      OWASP Top 10 · Authentication · Access control · IDOR/BOLA · Secure API design
+    </td>
+    <td width="50%" valign="top">
+      <b>02 / Offensive Security</b><br/><br/>
+      Vulnerability assessment · Reconnaissance · Authorized penetration testing
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>03 / Defensive Security</b><br/><br/>
+      SOC fundamentals · Wazuh SIEM · Threat hunting · Log analysis
+    </td>
+    <td width="50%" valign="top">
+      <b>04 / Network &amp; Secure Development</b><br/><br/>
+      Traffic analysis · Network scanning · Active Directory fundamentals · RBAC · Secrets management
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <a href="https://github.com/aswinrp777?tab=overview">
-    <img width="100%" alt="GitHub activity over the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=aswinrp777&amp;bg_color=0D1117&amp;color=E6EDF3&amp;line=2DD4BF&amp;point=FFFFFF&amp;area=true&amp;area_color=123C46&amp;hide_border=true&amp;custom_title=Contribution%20Activity%20%7C%20Last%2031%20Days" />
-  </a>
-  <a href="https://github.com/aswinrp777?tab=overview">
-    <img width="92%" alt="Total contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=aswinrp777&amp;theme=dark&amp;background=0D1117&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakLabel=2DD4BF&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=9DA7B3&amp;hide_border=true" />
-  </a>
-  <a href="https://github.com/aswinrp777?tab=repositories">
-    <img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aswinrp777&amp;theme=github_dark" />
-    <img width="48%" alt="Programming languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aswinrp777&amp;theme=github_dark" />
-  </a>
+  <sub>SECURITY TOOLKIT · LEARNING &amp; PRACTICE</sub><br/><br/>
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=39FF88" />
+  <img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=FF6633" />
+  <img alt="Nmap" src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&amp;logoColor=white" />
+  <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&amp;logo=wireshark&amp;logoColor=1679A7" />
+  <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&amp;logoColor=white" />
+</div>
+
+## 03 - Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img alt="Accessibility and IoT" src="https://img.shields.io/badge/01-ACCESSIBILITY_%26_IOT-087B42?style=flat-square" />
+      <h3>ColAid</h3>
+      <p>Wearable-assisted color vision accessibility system integrating mobile software, color identification and assistive feedback.</p>
+      <p><code>Flutter</code> <code>Flask</code> <code>ESP32</code></p>
+      <a href="https://github.com/aswinrp777/COLAID"><img alt="View ColAid repository" src="https://img.shields.io/badge/VIEW_PROJECT-173B2B?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img alt="Full-stack and access control" src="https://img.shields.io/badge/02-FULL_STACK_%26_RBAC-087B42?style=flat-square" />
+      <h3>TaskDoer</h3>
+      <p>Project and task management platform with role-based access, admin workflows and team task tracking.</p>
+      <p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code></p>
+      <a href="https://github.com/aswinrp777/TaskDoer"><img alt="View TaskDoer repository" src="https://img.shields.io/badge/VIEW_PROJECT-173B2B?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img alt="Artificial intelligence and developer tools" src="https://img.shields.io/badge/03-AI_%26_DEVTOOLS-087B42?style=flat-square" />
+      <h3>ROSETTACODE</h3>
+      <p>AI-assisted Python ↔ Java code conversion platform using the Google Gemini API.</p>
+      <p><code>JavaScript</code> <code>Gemini API</code> <code>Tailwind CSS</code></p>
+      <a href="https://github.com/aswinrp777/ROSETTACODE-main"><img alt="View ROSETTACODE repository" src="https://img.shields.io/badge/VIEW_PROJECT-173B2B?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <img alt="Productivity and finance" src="https://img.shields.io/badge/04-PRODUCTIVITY_%26_FINANCE-087B42?style=flat-square" />
+      <h3>Expense Tracker</h3>
+      <p>Family expense management application with reminders and calendar integration.</p>
+      <p><code>Expense tracking</code> <code>Reminders</code></p>
+      <a href="https://github.com/aswinrp777/expensetracker"><img alt="View Expense Tracker repository" src="https://img.shields.io/badge/VIEW_PROJECT-173B2B?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
+
+## 04 - Technical Stack
+
+<div align="center">
+  <b>Programming</b><br/><br/>
+  <img alt="Python, Java, JavaScript and C" src="https://skillicons.dev/icons?i=py,java,js,c&amp;theme=dark" /><br/>
+  <sub>Python · Java · JavaScript · C · SQL</sub><br/><br/>
+  <b>Application Development</b><br/><br/>
+  <img alt="HTML, CSS, React, Tailwind, Flutter, Node.js, Express and Flask" src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter,nodejs,express,flask&amp;theme=dark&amp;perline=8" /><br/>
+  <sub>HTML · CSS · React · Tailwind · Flutter · Node.js · Express · Flask</sub><br/><br/>
+  <b>Data, Security &amp; Developer Tools</b><br/><br/>
+  <img alt="MongoDB, MySQL, Linux, Kali, Git, GitHub, VS Code and Postman" src="https://skillicons.dev/icons?i=mongodb,mysql,linux,kali,git,github,vscode,postman&amp;theme=dark&amp;perline=8" /><br/>
+  <sub>MongoDB · MySQL · Linux · Kali · Git · GitHub · VS Code · Postman</sub><br/><br/>
+  <b>AI &amp; Embedded Systems</b><br/><br/>
+  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini_API-0D1117?style=flat-square&amp;logo=googlegemini&amp;logoColor=8E9DF8" />
+  <img alt="ESP32" src="https://img.shields.io/badge/ESP32-0D1117?style=flat-square&amp;logo=espressif&amp;logoColor=E7352C" />
+  <img alt="Bluetooth" src="https://img.shields.io/badge/Bluetooth-0D1117?style=flat-square&amp;logo=bluetooth&amp;logoColor=60A5FA" />
+  <img alt="Sensors" src="https://img.shields.io/badge/Sensors-0D1117?style=flat-square" />
+  <img alt="Render" src="https://img.shields.io/badge/Render-0D1117?style=flat-square&amp;logo=render&amp;logoColor=white" />
+</div>
+
+## 05 - TryHackMe
+
+<div align="center">
+  <sub>HANDS-ON CYBERSECURITY / PRACTICAL LEARNING</sub><br/><br/>
+  <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe profile: aswinrp79" src="https://img.shields.io/badge/TryHackMe-aswinrp79-008F39?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=0D1117" /></a>
+  <p>Cybersecurity labs, security challenges and practical learning in authorized environments.</p>
+  <a href="https://tryhackme.com/p/aswinrp79"><img alt="View TryHackMe profile and achievements" src="https://img.shields.io/badge/VIEW_PROFILE_%26_ACHIEVEMENTS-173B2B?style=flat-square&amp;logoColor=white" /></a>
+</div>
+
+<!-- Optional: To display your official TryHackMe statistics card, copy the image URL from your TryHackMe profile badge sharing options and insert it here inside an img tag linked to https://tryhackme.com/p/aswinrp79. GitHub README files do not support iframe embeds. -->
+
+## 06 - Activity Dashboard
+
+<div align="center">
+  <sub>CONTRIBUTION TELEMETRY / AUTOMATICALLY GENERATED</sub><br/><br/>
+  <a href="https://github.com/aswinrp777?tab=overview"><img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=aswinrp777&amp;bg_color=0D1117&amp;color=E6EDF3&amp;line=39FF88&amp;point=BBF7D0&amp;area=true&amp;area_color=123D27&amp;hide_border=true&amp;custom_title=Contribution%20Timeline" /></a>
+  <a href="https://github.com/aswinrp777?tab=overview"><img width="98%" alt="Total contributions, current and longest streak" src="https://streak-stats.demolab.com/?user=aswinrp777&amp;theme=dark&amp;background=0D1117&amp;ring=39FF88&amp;fire=39FF88&amp;currStreakLabel=39FF88&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=E6EDF3&amp;dates=9DA7B3&amp;hide_border=true" /></a>
+  <a href="https://github.com/aswinrp777?tab=repositories"><img width="48%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aswinrp777&amp;theme=github_dark" /></a>
+  <a href="https://github.com/aswinrp777?tab=repositories"><img width="48%" alt="Repository language distribution" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aswinrp777&amp;theme=github_dark" /></a>
 </div>
 
 <details>
-  <summary><b>Expand detailed contribution analytics</b></summary>
-  <br />
+  <summary><b>View expanded contribution analytics</b></summary>
+  <br/>
   <div align="center">
     <img width="100%" alt="GitHub profile contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aswinrp777&amp;theme=github_dark" />
   </div>
 </details>
 
-<sub>Charts reflect available GitHub activity and may be cached. Language distribution describes repositories, not skill proficiency.</sub>
-
-## 🐍 Contribution Activity
+<sub>Activity data may be cached. Language distribution reflects repositories, not skill proficiency.</sub>
 
 <div align="center">
-  <img width="100%" alt="Animated GitHub contribution snake" src="https://github.com/aswinrp777/aswinrp777/blob/output/github-snake-dark.svg?raw=true" />
+  <h3>Contribution Snake</h3>
+  <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/aswinrp777/aswinrp777/output/github-snake-dark.svg" />
 </div>
 
 ---
-
 <div align="center">
-  <b>BUILD · ANALYZE · SECURE</b>
-  <p>Always learning. Always building. Always improving.</p>
-  <img width="100%" alt="Teal gradient footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:123C46,100:008F78&height=100&section=footer" />
+  <b>BUILD &nbsp; / &nbsp; ANALYZE &nbsp; / &nbsp; SECURE</b>
+  <p><sub>Understanding how systems work, how they fail, and how to defend them.</sub></p>
+  <img width="100%" alt="Emerald gradient footer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:103A28,100:008F39&amp;height=90&amp;section=footer" />
 </div>
