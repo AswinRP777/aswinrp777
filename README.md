@@ -16,7 +16,7 @@
 
 ## 01 - Profile
 
-I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. I have hands-on mobile app development experience with **Flutter and Dart**, demonstrated through **[ColAid](https://github.com/aswinrp777/COLAID)**, my final-year B.Tech main project. My background in mobile and full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
+I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. I am familiar with **Splunk and Wazuh** for security monitoring and log analysis. I have hands-on mobile app development experience with **Flutter and Dart**, demonstrated through **[ColAid](https://github.com/aswinrp777/COLAID)**, my final-year B.Tech main project. My background in mobile and full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
 
 ```text
 aswin@portfolio:~$ whoami
@@ -28,6 +28,7 @@ aswin@portfolio:~$ whoami
   BACKGROUND  Full-stack, AI & IoT applications
   EXPLORE     Web/API security, VAPT, SOC & SIEM
   SECURITY    Metasploit Framework (msfconsole)
+  SIEM        Splunk & Wazuh
   LABS        Metasploitable & TryHackMe
   INTERESTS   Active Directory, network security & automation
   AI TOOLS    ChatGPT, Gemini, Claude, DeepSeek
@@ -59,7 +60,7 @@ aswin@portfolio:~$ whoami
   <tr>
     <td width="50%" valign="top">
       <b>03 / Defensive Security</b><br/><br/>
-      SOC fundamentals · Wazuh SIEM · Threat hunting · Log analysis
+      SOC fundamentals · Splunk &amp; Wazuh · Security monitoring · Threat hunting · Log analysis
     </td>
     <td width="50%" valign="top">
       <b>04 / Network &amp; Secure Development</b><br/><br/>
@@ -75,7 +76,10 @@ aswin@portfolio:~$ whoami
   <img alt="Nmap" src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&amp;logoColor=white" />
   <a href="https://www.metasploit.com/"><img alt="Metasploit Framework (msfconsole)" src="https://img.shields.io/badge/Metasploit_(msfconsole)-0D1117?style=for-the-badge&amp;logo=metasploit&amp;logoColor=2596CD" /></a>
   <img alt="Wireshark" src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&amp;logo=wireshark&amp;logoColor=1679A7" />
+  <br/><br/>
+  <sub>DEFENSIVE SECURITY · SIEM &amp; MONITORING</sub><br/><br/>
   <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&amp;logoColor=white" />
+  <a href="https://www.splunk.com/"><img alt="Splunk" src="https://img.shields.io/badge/Splunk-0D1117?style=for-the-badge&amp;logo=splunk&amp;logoColor=FF6B35" /></a>
   <br/><br/>
   <sub>SECURITY LABS · PRACTICAL TRAINING</sub><br/><br/>
   <a href="https://docs.rapid7.com/metasploit/metasploitable-2/"><img alt="Metasploitable" src="https://img.shields.io/badge/Metasploitable-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=39FF88" /></a>
