@@ -2,8 +2,8 @@
 <div align="center">
   <img width="100%" alt="Aswin R P — Cybersecurity and Ethical Hacking" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:103A28,100:008F39&amp;height=230&amp;section=header&amp;text=ASWIN%20R%20P&amp;fontSize=44&amp;fontColor=ECFDF5&amp;fontAlignY=37&amp;desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&amp;descSize=15&amp;descAlignY=57&amp;animation=fadeIn" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Build.+Analyze.+Secure." />
-    <img alt="Cybersecurity, ethical hacking, web and API security, VAPT, SOC, SIEM and security automation" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=087B42&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Build.+Analyze.+Secure." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Mobile+App+Development+%7C+Flutter+%26+Dart;Build.+Analyze.+Secure." />
+    <img alt="Cybersecurity, ethical hacking, web and API security, VAPT, SOC, SIEM, security automation and Flutter mobile development" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=087B42&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Mobile+App+Development+%7C+Flutter+%26+Dart;Build.+Analyze.+Secure." />
   </picture>
   <p><b>Build securely. Test responsibly. Defend intelligently.</b></p>
   <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-008F39?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
@@ -16,7 +16,7 @@
 
 ## 01 - Profile
 
-I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. My background in full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
+I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. I have hands-on mobile app development experience with **Flutter and Dart**, demonstrated through **[ColAid](https://github.com/aswinrp777/COLAID)**, my final-year B.Tech main project. My background in mobile and full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
 
 ```text
 aswin@portfolio:~$ whoami
@@ -24,6 +24,7 @@ aswin@portfolio:~$ whoami
   EDUCATION   B.Tech — Computer Science and Engineering
   RESULT      First Class | Aggregate CGPA: 7.38
   FOCUS       Cybersecurity & Ethical Hacking
+  MOBILE      Flutter & Dart | ColAid (B.Tech main project)
   BACKGROUND  Full-stack, AI & IoT applications
   EXPLORE     Web/API security, VAPT, SOC & SIEM
   INTERESTS   Active Directory, network security & automation
@@ -80,9 +81,9 @@ aswin@portfolio:~$ whoami
   <tr>
     <td width="50%" valign="top">
       <img alt="Accessibility and IoT" src="https://img.shields.io/badge/01-ACCESSIBILITY_%26_IOT-087B42?style=flat-square" />
-      <h3>ColAid</h3>
-      <p>Wearable-assisted color vision accessibility system integrating mobile software, color identification and assistive feedback.</p>
-      <p><code>Flutter</code> <code>Flask</code> <code>ESP32</code></p>
+      <h3>ColAid — B.Tech Main Project</h3>
+      <p>Wearable-assisted color vision accessibility system for people with color vision deficiency. Its mobile app, developed with Flutter and Dart, integrates color identification and assistive feedback with a Flask backend and ESP32 hardware.</p>
+      <p><code>Flutter</code> <code>Dart</code> <code>Flask</code> <code>ESP32</code></p>
       <a href="https://github.com/aswinrp777/COLAID"><img alt="View ColAid repository" src="https://img.shields.io/badge/VIEW_PROJECT-173B2B?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
@@ -115,11 +116,14 @@ aswin@portfolio:~$ whoami
 
 <div align="center">
   <b>Programming</b><br/><br/>
-  <img alt="Python, Java, JavaScript and C" src="https://skillicons.dev/icons?i=py,java,js,c&amp;theme=dark" /><br/>
-  <sub>Python · Java · JavaScript · C · SQL</sub><br/><br/>
-  <b>Application Development</b><br/><br/>
-  <img alt="HTML, CSS, React, Tailwind, Flutter, Node.js, Express and Flask" src="https://skillicons.dev/icons?i=html,css,react,tailwind,flutter,nodejs,express,flask&amp;theme=dark&amp;perline=8" /><br/>
-  <sub>HTML · CSS · React · Tailwind · Flutter · Node.js · Express · Flask</sub><br/><br/>
+  <img alt="Python, Java, JavaScript, C and Dart" src="https://skillicons.dev/icons?i=py,java,js,c,dart&amp;theme=dark" /><br/>
+  <sub>Python · Java · JavaScript · C · Dart · SQL</sub><br/><br/>
+  <b>Mobile App Development</b><br/><br/>
+  <img alt="Flutter and Dart" src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" /><br/>
+  <sub>Flutter · Dart · Mobile application development · API integration</sub><br/><br/>
+  <b>Web &amp; Backend Development</b><br/><br/>
+  <img alt="HTML, CSS, React, Tailwind, Node.js, Express and Flask" src="https://skillicons.dev/icons?i=html,css,react,tailwind,nodejs,express,flask&amp;theme=dark&amp;perline=8" /><br/>
+  <sub>HTML · CSS · React · Tailwind · Node.js · Express · Flask</sub><br/><br/>
   <b>Data, Security &amp; Developer Tools</b><br/><br/>
   <img alt="MongoDB, MySQL, Linux, Kali, Git, GitHub, VS Code and Postman" src="https://skillicons.dev/icons?i=mongodb,mysql,linux,kali,git,github,vscode,postman&amp;theme=dark&amp;perline=8" /><br/>
   <sub>MongoDB · MySQL · Linux · Kali · Git · GitHub · VS Code · Postman</sub><br/><br/>
