@@ -11,13 +11,14 @@
   <a href="https://github.com/aswinrp777?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOSITORIES-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
   <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TRYHACKME-173B2B?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
   <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box" src="https://img.shields.io/badge/HACK_THE_BOX-173B2B?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
+  <a href="https://portswigger.net/web-security"><img alt="PortSwigger Web Security Academy" src="https://img.shields.io/badge/PortSwigger_Academy-0D1117?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=FF6633" /></a>
   <p><img alt="Profile views" src="https://komarev.com/ghpvc/?username=aswinrp777&amp;label=PROFILE%20VIEWS&amp;color=008f39&amp;style=flat-square" /></p>
   <p><sub><a href="#01---profile">PROFILE</a> &nbsp; / &nbsp; <a href="#02---security">SECURITY</a> &nbsp; / &nbsp; <a href="#03---selected-work">PROJECTS</a> &nbsp; / &nbsp; <a href="#04---technical-stack">STACK</a> &nbsp; / &nbsp; <a href="#05---security-labs">LABS</a> &nbsp; / &nbsp; <a href="#06---activity-dashboard">ACTIVITY</a></sub></p>
 </div>
 
 ## 01 - Profile
 
-I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. I am familiar with **Splunk and Wazuh** for security monitoring and log analysis. I have hands-on mobile app development experience with **Flutter and Dart**, demonstrated through **[ColAid](https://github.com/aswinrp777/COLAID)**, my final-year B.Tech main project. My background in mobile and full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
+I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. I am also studying web application security and ethical hacking through **PortSwigger Web Security Academy**. I am familiar with **Splunk and Wazuh** for security monitoring and log analysis. I have hands-on mobile app development experience with **Flutter and Dart**, demonstrated through **[ColAid](https://github.com/aswinrp777/COLAID)**, my final-year B.Tech main project. My background in mobile and full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
 
 ```text
 aswin@portfolio:~$ whoami
@@ -31,6 +32,7 @@ aswin@portfolio:~$ whoami
   SECURITY    Metasploit Framework (msfconsole)
   SIEM        Splunk & Wazuh
   LABS        Metasploitable, TryHackMe & Hack The Box
+  WEB LABS    PortSwigger Web Security Academy
   INTERESTS   Active Directory, network security & automation
   AI TOOLS    ChatGPT, Gemini, Claude, DeepSeek
   DEV TOOLS   OpenAI Codex, Google Antigravity, VS Code
@@ -86,6 +88,7 @@ aswin@portfolio:~$ whoami
   <a href="https://docs.rapid7.com/metasploit/metasploitable-2/"><img alt="Metasploitable" src="https://img.shields.io/badge/Metasploitable-0D1117?style=for-the-badge&amp;logo=linux&amp;logoColor=39FF88" /></a>
   <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-0D1117?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=39FF88" /></a>
   <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box" src="https://img.shields.io/badge/Hack_The_Box-0D1117?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
+  <a href="https://portswigger.net/web-security"><img alt="PortSwigger Web Security Academy" src="https://img.shields.io/badge/PortSwigger_Academy-0D1117?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=FF6633" /></a>
   <br/>
   <sub>Familiar with Metasploit Framework (msfconsole) and intentionally vulnerable virtual machines for authorized security testing.</sub>
 </div>
@@ -177,17 +180,23 @@ aswin@portfolio:~$ whoami
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://tryhackme.com/p/aswinrp79"><img alt="TryHackMe profile: aswinrp79" src="https://img.shields.io/badge/TryHackMe-aswinrp79-008F39?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white&amp;labelColor=0D1117" /></a>
       <h3>TryHackMe</h3>
       <p>Cybersecurity labs, guided learning and practical challenges.</p>
       <a href="https://tryhackme.com/p/aswinrp79"><img alt="View TryHackMe profile" src="https://img.shields.io/badge/VIEW_PROFILE-173B2B?style=flat-square&amp;logo=tryhackme&amp;logoColor=white" /></a>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="Hack The Box profile" src="https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=9FEF00&amp;labelColor=0D1117" /></a>
       <h3>Hack The Box</h3>
       <p>Hands-on security training and authorized hacking challenges.</p>
       <a href="https://profile.hackthebox.com/profile/01a0197d-feab-702e-b0b8-0bac4c3205a9"><img alt="View Hack The Box profile" src="https://img.shields.io/badge/VIEW_PROFILE-173B2B?style=flat-square&amp;logo=hackthebox&amp;logoColor=9FEF00" /></a>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <a href="https://portswigger.net/web-security"><img alt="PortSwigger Web Security Academy" src="https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white&amp;labelColor=0D1117" /></a>
+      <h3>Web Security Academy</h3>
+      <p>Studying web application security and ethical hacking through interactive vulnerability labs.</p>
+      <a href="https://portswigger.net/web-security"><img alt="Explore Web Security Academy" src="https://img.shields.io/badge/VIEW_ACADEMY-173B2B?style=flat-square&amp;logo=burpsuite&amp;logoColor=FF6633" /></a>
     </td>
   </tr>
 </table>
