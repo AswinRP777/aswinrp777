@@ -1,9 +1,9 @@
 <!-- ASWIN R P | GitHub profile -->
 <div align="center">
-  <img width="100%" alt="Aswin R P — Cybersecurity and software development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:103A28,100:008F39&amp;height=230&amp;section=header&amp;text=ASWIN%20R%20P&amp;fontSize=44&amp;fontColor=ECFDF5&amp;fontAlignY=37&amp;desc=CYBERSECURITY%20%7C%20FULL-STACK%20DEVELOPMENT&amp;descSize=15&amp;descAlignY=57&amp;animation=fadeIn" />
+  <img width="100%" alt="Aswin R P — Cybersecurity and Ethical Hacking" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:103A28,100:008F39&amp;height=230&amp;section=header&amp;text=ASWIN%20R%20P&amp;fontSize=44&amp;fontColor=ECFDF5&amp;fontAlignY=37&amp;desc=CYBERSECURITY%20%7C%20ETHICAL%20HACKING&amp;descSize=15&amp;descAlignY=57&amp;animation=fadeIn" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
-    <img alt="Web and API security, VAPT, SOC, SIEM and full-stack development" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=087B42&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Full-Stack+Development;Build.+Analyze.+Secure." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=39FF88&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Build.+Analyze.+Secure." />
+    <img alt="Cybersecurity, ethical hacking, web and API security, VAPT, SOC, SIEM and security automation" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=087B42&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Cybersecurity+%26+Ethical+Hacking;Web+%26+API+Security;Vulnerability+Assessment+%26+Pentesting;SOC+%2F+SIEM+%2F+Threat+Detection;Security+Automation;Build.+Analyze.+Secure." />
   </picture>
   <p><b>Build securely. Test responsibly. Defend intelligently.</b></p>
   <a href="https://www.linkedin.com/in/aswinrp07"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-008F39?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
@@ -16,17 +16,29 @@
 
 ## 01 - Profile
 
-I'm a cybersecurity enthusiast and full-stack developer with a computer science background. I explore application security through authorized VAPT practice and defensive security through SOC labs, while building software across web development, AI and IoT.
+I am a **B.Tech graduate in Computer Science and Engineering**, currently focused on **cybersecurity and ethical hacking**. My interests include web and API security, vulnerability assessment and penetration testing (VAPT), and defensive security through SOC and SIEM labs. My background in full-stack development, AI and IoT helps me understand how applications are built and how they can be secured. I also use AI-assisted development tools to support my technical learning and workflows.
 
 ```text
 aswin@portfolio:~$ whoami
 
-  FOCUS       Cybersecurity & Application Security
-  BUILD       Full-stack, AI & IoT applications
+  EDUCATION   B.Tech — Computer Science and Engineering
+  RESULT      First Class | Aggregate CGPA: 7.38
+  FOCUS       Cybersecurity & Ethical Hacking
+  BACKGROUND  Full-stack, AI & IoT applications
   EXPLORE     Web/API security, VAPT, SOC & SIEM
   INTERESTS   Active Directory, network security & automation
+  AI TOOLS    ChatGPT, Gemini, Claude, DeepSeek
+  DEV TOOLS   OpenAI Codex, Google Antigravity, VS Code
   APPROACH    Build securely. Test responsibly.
 ```
+
+### Education
+
+<div align="center">
+  <img alt="B.Tech — Computer Science and Engineering" src="https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-173B2B?style=for-the-badge&amp;labelColor=0D1117" />
+  <img alt="First Class" src="https://img.shields.io/badge/CLASS-FIRST_CLASS-008F39?style=for-the-badge&amp;labelColor=0D1117" />
+  <img alt="Aggregate CGPA 7.38" src="https://img.shields.io/badge/CGPA-7.38-008F39?style=for-the-badge&amp;labelColor=0D1117" />
+</div>
 
 ## 02 - Security
 
@@ -117,6 +129,25 @@ aswin@portfolio:~$ whoami
   <img alt="Bluetooth" src="https://img.shields.io/badge/Bluetooth-0D1117?style=flat-square&amp;logo=bluetooth&amp;logoColor=60A5FA" />
   <img alt="Sensors" src="https://img.shields.io/badge/Sensors-0D1117?style=flat-square" />
   <img alt="Render" src="https://img.shields.io/badge/Render-0D1117?style=flat-square&amp;logo=render&amp;logoColor=white" />
+</div>
+
+
+### AI & Agentic Development
+
+<div align="center">
+  <sub>AI ASSISTANTS · CODING AGENTS · DEVELOPER WORKFLOWS</sub><br/><br/>
+  <b>AI Assistants</b><br/><br/>
+  <a href="https://chatgpt.com/"><img alt="ChatGPT" src="https://img.shields.io/badge/ChatGPT-0D1117?style=for-the-badge&amp;logo=openai&amp;logoColor=39FF88" /></a>
+  <a href="https://gemini.google.com/"><img alt="Google Gemini" src="https://img.shields.io/badge/Gemini-0D1117?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=8E9DF8" /></a>
+  <a href="https://claude.ai/"><img alt="Claude" src="https://img.shields.io/badge/Claude-0D1117?style=for-the-badge&amp;logo=claude&amp;logoColor=D97757" /></a>
+  <a href="https://www.deepseek.com/"><img alt="DeepSeek" src="https://img.shields.io/badge/DeepSeek-0D1117?style=for-the-badge&amp;logoColor=4D6BFE" /></a>
+  <br/><br/>
+  <b>Coding Agents &amp; Development Environments</b><br/><br/>
+  <a href="https://github.com/openai/codex"><img alt="OpenAI Codex" src="https://img.shields.io/badge/OpenAI_Codex-0D1117?style=for-the-badge&amp;logo=openai&amp;logoColor=39FF88" /></a>
+  <a href="https://antigravity.google/"><img alt="Google Antigravity" src="https://img.shields.io/badge/Google_Antigravity-0D1117?style=for-the-badge&amp;logo=google&amp;logoColor=4285F4" /></a>
+  <a href="https://code.visualstudio.com/"><img alt="Visual Studio Code" src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&amp;logoColor=007ACC" /></a>
+  <br/><br/>
+  <sub>Familiar with AI-assisted software development and agentic coding workflows.</sub>
 </div>
 
 ## 05 - TryHackMe
